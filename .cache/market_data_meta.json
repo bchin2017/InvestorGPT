@@ -2,8 +2,8 @@
   "INTC": {
     "ticker": "INTC",
     "source_api": "https://query1.finance.yahoo.com/v8/finance/chart/INTC",
-    "fetched_on": "2026-12-25",
-    "fetched_at_utc": "2026-12-25T10:19:45.098607+00:00",
+    "fetched_on": "2026-12-28",
+    "fetched_at_utc": "2026-12-28T11:15:10.473889+00:00",
     "rows": 11790,
     "start_date": "1980-03-17",
     "end_date": "2026-12-24",
@@ -13,8 +13,8 @@
   "MU": {
     "ticker": "MU",
     "source_api": "https://query1.finance.yahoo.com/v8/finance/chart/MU",
-    "fetched_on": "2026-12-25",
-    "fetched_at_utc": "2026-12-25T10:19:45.350452+00:00",
+    "fetched_on": "2026-12-28",
+    "fetched_at_utc": "2026-12-28T11:15:10.726774+00:00",
     "rows": 10725,
     "start_date": "1984-06-01",
     "end_date": "2026-12-24",
