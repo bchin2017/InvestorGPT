@@ -2,23 +2,23 @@
   "INTC": {
     "ticker": "INTC",
     "source_api": "https://query1.finance.yahoo.com/v8/finance/chart/INTC",
-    "fetched_on": "2026-12-30",
-    "fetched_at_utc": "2026-12-30T10:36:58.967867+00:00",
-    "rows": 11792,
+    "fetched_on": "2026-12-31",
+    "fetched_at_utc": "2026-12-31T10:40:28.276505+00:00",
+    "rows": 11793,
     "start_date": "1980-03-17",
-    "end_date": "2026-12-29",
-    "last_close": 57.5,
+    "end_date": "2026-12-30",
+    "last_close": 56.56999969482422,
     "csv_path": "/home/runner/work/InvestorGPT/InvestorGPT/data/stock_history/intc_history.csv"
   },
   "MU": {
     "ticker": "MU",
     "source_api": "https://query1.finance.yahoo.com/v8/finance/chart/MU",
-    "fetched_on": "2026-12-30",
-    "fetched_at_utc": "2026-12-30T10:36:59.370265+00:00",
-    "rows": 10727,
+    "fetched_on": "2026-12-31",
+    "fetched_at_utc": "2026-12-31T10:40:28.618924+00:00",
+    "rows": 10728,
     "start_date": "1984-06-01",
-    "end_date": "2026-12-29",
-    "last_close": 712.3499755859375,
+    "end_date": "2026-12-30",
+    "last_close": 698.219970703125,
     "csv_path": "/home/runner/work/InvestorGPT/InvestorGPT/data/stock_history/mu_history.csv"
   }
 }
